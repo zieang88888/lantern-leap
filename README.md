@@ -4,7 +4,7 @@
 
 点一下起跳，半空再点一下，让灯笼接住小猫。停多久都可以。等你准备好，再点一下，从灯上跳到屋顶。
 
-三章，24 关，72 条金鱼。无需联网或注册。三个版本任选一个，进度分别保存在本机。
+三章，24 关，72 条金鱼。无需联网或注册。两个版本任选一个，进度分别保存在本机。
 
 ## 选一个版本试玩
 
@@ -12,9 +12,8 @@
 | --- | --- | --- |
 | 安卓手机 | [Android APK](https://github.com/zieang88888/lantern-leap/releases/download/v1.0/LanternLeap-Android-v1.0.apk) | Android 10 及以上，需较新的系统 WebView。下载后安装，使用测试签名。 |
 | Windows 电脑 | [Windows x64 EXE](https://github.com/zieang88888/lantern-leap/releases/download/v1.0/LanternLeap-Windows-x64-v1.0.exe) | Windows 10 或 11，需已安装 .NET Framework 和 WebView2。下载后双击，F11 切换全屏。未做商业签名。 |
-| 离线网页 | [本地 HTML](https://github.com/zieang88888/lantern-leap/releases/download/v1.0/LanternLeap-Web-offline-v1.0.html) | 下载并保存完整 HTML 文件，在电脑上用新版 Edge 或 Chrome 打开。无需启动服务器。 |
 
-三个版本都需要支持 WebAssembly 的浏览器或 WebView。没有 iOS 安装包。手机聊天窗口的文件预览无法代替浏览器或安装包。
+两个版本都需要支持 WebAssembly 的 WebView。没有 iOS 安装包。
 
 ## 想试试第 7 关？
 
